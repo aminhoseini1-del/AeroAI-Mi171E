@@ -1,0 +1,10 @@
+{
+  "name": "AeroAI Mi-171E",
+  "short_name": "AeroAI",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1421",
+  "theme_color": "#101b2b",
+  "lang": "fa",
+  "dir": "rtl"
+}
